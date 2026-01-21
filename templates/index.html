@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NLP Pipeline — Генерация ТЗ</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero__content">
+        <h1>Генерация ТЗ по URL и ключевым словам</h1>
+        <p>Введите список URL и ключевых фраз. Сервис запустит пайплайн и вернет готовое ТЗ.</p>
+      </div>
+    </header>
+
+    <main class="main">
+      <form method="POST" class="card">
+        <div class="field">
+          <label for="name">Название задания</label>
+          <input id="name" name="name" type="text" placeholder="Например: Ипотека — январь" value="{{ name }}" />
+        </div>
+        <div class="grid">
+          <div class="field">
+            <label for="urls">URL-адреса (по одному в строке)</label>
+            <textarea id="urls" name="urls" rows="12" placeholder="https://example.com/page">{{ urls }}</textarea>
+          </div>
+          <div class="field">
+            <label for="keywords">Ключевые фразы (по одной в строке)</label>
+            <textarea id="keywords" name="keywords" rows="12" placeholder="ключевая фраза">{{ keywords }}</textarea>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="submit">Сгенерировать ТЗ</button>
+        </div>
+      </form>
+
+      {% if result %}
+      <section class="card">
+        <h2>Результат</h2>
+        {% if result.ok %}
+          <div class="status success">Готово. ТЗ сгенерировано.</div>
+          <div class="output">
+            <pre>{{ result.tz }}</pre>
+          </div>
+        {% else %}
+          <div class="status error">Ошибка при выполнении пайплайна.</div>
+        {% endif %}
+        <details class="log">
+          <summary>Лог выполнения</summary>
+          <pre>{{ result.log }}</pre>
+        </details>
+      </section>
+      {% endif %}
+
+      <section class="card">
+        <h2>Последние задания</h2>
+        {% if jobs and jobs|length > 0 %}
+          <div class="table">
+            <div class="table__row table__head">
+              <div>ID</div>
+              <div>Название</div>
+              <div>Статус</div>
+              <div>Прогресс</div>
+              <div>Создано</div>
+              <div>Обновлено</div>
+            </div>
+            {% for job in jobs %}
+            <div class="table__row">
+              <div>{{ job.id }}</div>
+              <div><a href="{{ url_for('job', job_id=job.id) }}">{{ job.name }}</a></div>
+              <div>{{ job.status }}</div>
+              <div>{{ job.progress }}%</div>
+              <div>{{ job.created_at }}</div>
+              <div>{{ job.updated_at }}</div>
+            </div>
+            {% endfor %}
+          </div>
+        {% else %}
+          <p class="muted">Пока нет заданий.</p>
+        {% endif %}
+      </section>
+    </main>
+  </div>
+</body>
+</html>

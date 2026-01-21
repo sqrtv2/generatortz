@@ -1,0 +1,28 @@
+================================================================================
+🔎 СРАВНЕНИЕ ЭКСТРАКТОРОВ КОНТЕНТА
+================================================================================
+URL обработано: 14
+Суммарно слов (BS): 10376
+Суммарно слов (trafilatura): 10924
+trafilatura лучше: 6
+BeautifulSoup лучше: 7
+Равенство: 1
+
+Детали по URL:
+- https://www.vbr.ru/banki/help/mortgage/chto-delat-posle-zakrytiya-ipoteki/ -> ошибка загрузки
+- https://domrfbank.ru/blog/chto-nuzhno-sdelat-posle-pogasheniya-ipoteki/ | BS: 467 слов, 3287 симв | TRF: 504 слов, 3518 симв
+- https://www.sravni.ru/ipoteka/info/chto-delat-posle-pogashenija-ipoteki/ | BS: 12 слов, 109 симв | TRF: 52 слов, 387 симв
+- https://samoletplus.ru/journal/chto-delat-posle-pogasheniya-ipoteki/ | BS: 1179 слов, 8384 симв | TRF: 1042 слов, 7348 симв
+- https://www.raiffeisen.ru/wiki/chto-nuzhno-sdelat-dlya-pogasheniya-ipoteki-ili-kredita/ | BS: 696 слов, 5107 симв | TRF: 468 слов, 3486 симв
+- https://blog.domclick.ru/ipoteka/post/ipoteka-vyplachena-obremenenie-snyato-chto-delat-dalshe -> ошибка загрузки
+- https://skejs.ru/press/news/ipoteka-zakryta-chto-dalshe-poshagovaya-instrukciya-posle-pogasheniya-kredita | BS: 2226 слов, 16365 симв | TRF: 2269 слов, 16454 симв
+- https://www.atb.su/blog/ipoteka/chto-delat-posle-pogasheniya-ipoteki/ | BS: 679 слов, 5017 симв | TRF: 644 слов, 4699 симв
+- https://navigator-tmn.ru/blog/chek-list-dejstvij-posle-pogasheniya-ipoteki/ | BS: 1165 слов, 8529 симв | TRF: 1160 слов, 8478 симв
+- https://uralsib.ru/faq/personal/ipoteka/pogashenie-ipoteki/chto-delat-posle-polnogo-pogasheniya-ipoteki | BS: 325 слов, 2325 симв | TRF: 272 слов, 1970 симв
+- https://finance.rambler.ru/realty/55567292-kak-pravilno-zakryt-ipoteku-i-snyat-obremenenie-posle-pogasheniya/ | BS: 1139 слов, 8618 симв | TRF: 1153 слов, 8743 симв
+- https://sinara.ru/chastnym-licam/blog/kredity/chto-nuzhno-sdelat-posle-pogasheniya-ipoteki-ili-kredita | BS: 894 слов, 6413 симв | TRF: 747 слов, 5397 симв
+- https://www.mirkvartir.ru/journal/assistant/2021/04/12/kak-pravilno-zakryt/ | BS: 1594 слов, 11576 симв | TRF: 1034 слов, 7475 симв
+- https://georgievsk.ru/about/info/messages/207/13771/ -> ошибка загрузки
+- https://life.akbars.ru/personal-finance/zhivem-po-zakonu/kak-pravilno-zakryt-ipoteku-poshagovoe-rukovodstvo/ | BS: 0 слов, 0 симв | TRF: 930 слов, 6530 симв
+- https://www.cian.ru/stati-kak-snjat-obremenenie-s-kvartiry-posle-vyplaty-ipoteki-328348/ | BS: 0 слов, 0 симв | TRF: 0 слов, 0 симв
+- https://kvsspb.ru/klientam/shkola/chto-delat-posle-vyplaty-ipoteki/ | BS: 0 слов, 0 симв | TRF: 649 слов, 4773 симв

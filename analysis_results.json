@@ -1,0 +1,217 @@
+{
+  "total_files": 22,
+  "total_words": 14452,
+  "unique_words": 3787,
+  "total_chars": 89051,
+  "key_terms": {
+    "ипотека": 259,
+    "банк": 227,
+    "кредит": 231,
+    "участник": 1,
+    "СВО": 1,
+    "военный": 18,
+    "ставка": 26,
+    "процент": 32,
+    "вне сок": 6,
+    "условие": 4,
+    "льгота": 10,
+    "рублей": 30,
+    "жилье": 49,
+    "документ": 139,
+    "требование": 6
+  },
+  "top_words": {
+    "ипотеки": 128,
+    "после": 114,
+    "можно": 78,
+    "кредита": 74,
+    "банк": 70,
+    "банка": 70,
+    "погашения": 67,
+    "обременения": 62,
+    "ипотека": 60,
+    "недвижимости": 59,
+    "нужно": 57,
+    "документы": 57,
+    "обременение": 54,
+    "кредит": 46,
+    "ипотеку": 43,
+    "онлайн": 39,
+    "погашении": 37,
+    "лет": 37,
+    "квартиры": 36,
+    "все": 35,
+    "срок": 35,
+    "чтобы": 34,
+    "долга": 33,
+    "документов": 33,
+    "только": 33,
+    "калькулятор": 33,
+    "собственности": 33,
+    "получить": 32,
+    "дней": 32,
+    "вернуть": 32,
+    "снять": 31,
+    "необходимо": 30,
+    "заявление": 29,
+    "снятия": 29,
+    "квартиру": 29,
+    "мфц": 28,
+    "деньги": 28,
+    "доли": 28,
+    "также": 27,
+    "росреестр": 27,
+    "сделать": 27,
+    "вам": 26,
+    "егрн": 26,
+    "под": 26,
+    "рублей": 26,
+    "могут": 26,
+    "закладная": 25,
+    "полностью": 24,
+    "обратиться": 24,
+    "ипотеке": 24
+  },
+  "topics": {
+    "Условия ипотеки": 384,
+    "Категории получателей": 12,
+    "Банки и услуги": 353,
+    "Жилищное обеспечение": 109,
+    "Льготы и поддержка": 45,
+    "Документы и требования": 228
+  },
+  "files_info": [
+    {
+      "filename": "atb.su_blog_ipoteka_chto-delat-posle-pogasheniya-ipoteki.txt",
+      "words": 644,
+      "chars": 4699,
+      "size_kb": 4.5888671875
+    },
+    {
+      "filename": "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+      "words": 1773,
+      "chars": 12785,
+      "size_kb": 12.4853515625
+    },
+    {
+      "filename": "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt",
+      "words": 217,
+      "chars": 1295,
+      "size_kb": 1.2646484375
+    },
+    {
+      "filename": "domrfbank.ru_blog_chto-nuzhno-sdelat-posle-pogasheniya-ipoteki.txt",
+      "words": 504,
+      "chars": 3518,
+      "size_kb": 3.435546875
+    },
+    {
+      "filename": "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt",
+      "words": 1153,
+      "chars": 8743,
+      "size_kb": 8.5380859375
+    },
+    {
+      "filename": "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt",
+      "words": 1584,
+      "chars": 11068,
+      "size_kb": 10.80859375
+    },
+    {
+      "filename": "kvsspb.ru_klientam_shkola_chto-delat-posle-vyplaty-ipoteki.txt",
+      "words": 649,
+      "chars": 4773,
+      "size_kb": 4.6611328125
+    },
+    {
+      "filename": "life.akbars.ru_personal-finance_zhivem-po-zakonu_kak-pravilno-zak.txt",
+      "words": 930,
+      "chars": 6530,
+      "size_kb": 6.376953125
+    },
+    {
+      "filename": "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt",
+      "words": 41,
+      "chars": 240,
+      "size_kb": 0.234375
+    },
+    {
+      "filename": "mirkvartir.ru_journal_assistant_2021_04_12_kak-pravilno-zakryt.txt",
+      "words": 1034,
+      "chars": 7475,
+      "size_kb": 7.2998046875
+    },
+    {
+      "filename": "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt",
+      "words": 122,
+      "chars": 902,
+      "size_kb": 0.880859375
+    },
+    {
+      "filename": "navigator-tmn.ru_blog_chek-list-dejstvij-posle-pogasheniya-ipoteki.txt",
+      "words": 1160,
+      "chars": 8478,
+      "size_kb": 8.279296875
+    },
+    {
+      "filename": "novostroy-m.ru_banki_sberbank_programs_voennaya.txt",
+      "words": 353,
+      "chars": 2550,
+      "size_kb": 2.490234375
+    },
+    {
+      "filename": "raiffeisen.ru_wiki_chto-nuzhno-sdelat-dlya-pogasheniya-ipoteki-i.txt",
+      "words": 468,
+      "chars": 3486,
+      "size_kb": 3.404296875
+    },
+    {
+      "filename": "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+      "words": 335,
+      "chars": 2582,
+      "size_kb": 2.521484375
+    },
+    {
+      "filename": "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt",
+      "words": 1042,
+      "chars": 7348,
+      "size_kb": 7.17578125
+    },
+    {
+      "filename": "sberbank.ru_ru_person_credits_home_mil.txt",
+      "words": 63,
+      "chars": 479,
+      "size_kb": 0.4677734375
+    },
+    {
+      "filename": "sinara.ru_chastnym-licam_blog_kredity_chto-nuzhno-sdelat-pos.txt",
+      "words": 747,
+      "chars": 5397,
+      "size_kb": 5.2705078125
+    },
+    {
+      "filename": "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt",
+      "words": 2269,
+      "chars": 16454,
+      "size_kb": 16.068359375
+    },
+    {
+      "filename": "sravni.ru_bank_sberbank-rossii_ipoteka_voennym.txt",
+      "words": 12,
+      "chars": 109,
+      "size_kb": 0.1064453125
+    },
+    {
+      "filename": "sravni.ru_ipoteka_info_chto-delat-posle-pogashenija-ipoteki.txt",
+      "words": 52,
+      "chars": 387,
+      "size_kb": 0.3779296875
+    },
+    {
+      "filename": "uralsib.ru_faq_personal_ipoteka_pogashenie-ipoteki_chto-delat.txt",
+      "words": 272,
+      "chars": 1970,
+      "size_kb": 1.923828125
+    }
+  ]
+}

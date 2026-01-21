@@ -1,0 +1,305 @@
+{
+  "total_files": 22,
+  "total_tokens": 14515,
+  "keywords": {
+    "после погашения ипотеки что надо делать дальше": 0,
+    "что делать после закрытия ипотеки": 0,
+    "после закрытия ипотеки что делать": 1,
+    "после погашения ипотеки что делать": 1,
+    "что делать после погашения ипотеки": 5,
+    "после выплаты ипотеки что делать дальше": 1,
+    "после закрытия ипотеки что нужно сделать": 0,
+    "после закрытия ипотеки что надо делать дальше": 2,
+    "после выплаты ипотеки что делать": 1,
+    "действия после погашения ипотеки": 1,
+    "что делать когда закрыл ипотеку": 0,
+    "ипотека выплачена дальнейшие действия": 0,
+    "что делать после последнего платежа по ипотеке": 0,
+    "после последнего платежа по ипотеке что делать": 0,
+    "выплатил ипотеку что делать дальше с документами": 0,
+    "после погашения ипотеки что надо делать": 0,
+    "что делать когда ипотека выплачена": 0,
+    "какие документы выдает банк при погашении ипотеки": 0,
+    "какие действия после погашения ипотеки": 0,
+    "что делать после закрытия кредита": 0,
+    "при закрытии ипотеки дальнейшие действия": 0,
+    "при полном погашении ипотеки что делать дальше": 0,
+    "порядок действий при закрытии ипотеки": 0,
+    "какие документы нужно получить в банке после закрытия ипотеки": 0,
+    "после выплаты ипотеки какие документы надо получить в банке": 0,
+    "после полного погашения ипотеки дальнейшие шаги": 0,
+    "что делать когда оплатил ипотеку": 0,
+    "последний платеж по ипотеке что дальше": 0,
+    "ипотека погашена дальнейшие действия": 0,
+    "действия при закрытии ипотеки": 0,
+    "какие действия после выплаты ипотеки": 0
+  },
+  "top_bigrams": [
+    {
+      "ngram": "после погашения",
+      "count": 41
+    },
+    {
+      "ngram": "погашения ипотеки",
+      "count": 35
+    },
+    {
+      "ngram": "снятия обременения",
+      "count": 28
+    },
+    {
+      "ngram": "снять обременение",
+      "count": 25
+    },
+    {
+      "ngram": "в росреестр",
+      "count": 23
+    },
+    {
+      "ngram": "если вы",
+      "count": 23
+    },
+    {
+      "ngram": "на лет",
+      "count": 21
+    },
+    {
+      "ngram": "из егрн",
+      "count": 20
+    },
+    {
+      "ngram": "лет на",
+      "count": 20
+    },
+    {
+      "ngram": "в течение",
+      "count": 19
+    },
+    {
+      "ngram": "обратиться в",
+      "count": 18
+    },
+    {
+      "ngram": "что делать",
+      "count": 18
+    },
+    {
+      "ngram": "о погашении",
+      "count": 17
+    },
+    {
+      "ngram": "после закрытия",
+      "count": 16
+    },
+    {
+      "ngram": "последнего платежа",
+      "count": 15
+    },
+    {
+      "ngram": "кредитные карты",
+      "count": 15
+    },
+    {
+      "ngram": "у банка",
+      "count": 15
+    },
+    {
+      "ngram": "у вас",
+      "count": 15
+    },
+    {
+      "ngram": "погашения кредита",
+      "count": 15
+    },
+    {
+      "ngram": "обременение с",
+      "count": 14
+    },
+    {
+      "ngram": "в банке",
+      "count": 14
+    },
+    {
+      "ngram": "погашении кредита",
+      "count": 14
+    },
+    {
+      "ngram": "вы можете",
+      "count": 14
+    },
+    {
+      "ngram": "для этого",
+      "count": 14
+    },
+    {
+      "ngram": "выплаты ипотеки",
+      "count": 14
+    },
+    {
+      "ngram": "рабочих дней",
+      "count": 13
+    },
+    {
+      "ngram": "материнского капитала",
+      "count": 13
+    },
+    {
+      "ngram": "по ипотеке",
+      "count": 13
+    },
+    {
+      "ngram": "справку о",
+      "count": 13
+    },
+    {
+      "ngram": "о полном",
+      "count": 13
+    }
+  ],
+  "top_trigrams": [
+    {
+      "ngram": "после погашения ипотеки",
+      "count": 29
+    },
+    {
+      "ngram": "на лет на",
+      "count": 18
+    },
+    {
+      "ngram": "лет на лет",
+      "count": 13
+    },
+    {
+      "ngram": "после закрытия ипотеки",
+      "count": 11
+    },
+    {
+      "ngram": "снять обременение с",
+      "count": 10
+    },
+    {
+      "ngram": "о полном погашении",
+      "count": 10
+    },
+    {
+      "ngram": "после выплаты ипотеки",
+      "count": 10
+    },
+    {
+      "ngram": "что делать после",
+      "count": 10
+    },
+    {
+      "ngram": "об отсутствии задолженности",
+      "count": 9
+    },
+    {
+      "ngram": "для снятия обременения",
+      "count": 8
+    },
+    {
+      "ngram": "выписка из егрн",
+      "count": 8
+    },
+    {
+      "ngram": "в залоге у",
+      "count": 8
+    },
+    {
+      "ngram": "обременение с недвижимости",
+      "count": 7
+    },
+    {
+      "ngram": "о том что",
+      "count": 7
+    },
+    {
+      "ngram": "о снятии обременения",
+      "count": 7
+    },
+    {
+      "ngram": "на сайте росреестра",
+      "count": 7
+    },
+    {
+      "ngram": "если у вас",
+      "count": 7
+    },
+    {
+      "ngram": "о погашении кредита",
+      "count": 7
+    },
+    {
+      "ngram": "залоге у банка",
+      "count": 7
+    },
+    {
+      "ngram": "после погашения кредита",
+      "count": 7
+    },
+    {
+      "ngram": "выписку из егрн",
+      "count": 7
+    },
+    {
+      "ngram": "делать после погашения",
+      "count": 7
+    },
+    {
+      "ngram": "внесения последнего платежа",
+      "count": 6
+    },
+    {
+      "ngram": "за неиспользованный период",
+      "count": 6
+    },
+    {
+      "ngram": "после полного погашения",
+      "count": 6
+    },
+    {
+      "ngram": "в этом случае",
+      "count": 6
+    },
+    {
+      "ngram": "на года на",
+      "count": 6
+    },
+    {
+      "ngram": "что нужно сделать",
+      "count": 6
+    },
+    {
+      "ngram": "полном погашении кредита",
+      "count": 6
+    },
+    {
+      "ngram": "полного погашения кредита",
+      "count": 6
+    }
+  ],
+  "files": [
+    "atb.su_blog_ipoteka_chto-delat-posle-pogasheniya-ipoteki.txt",
+    "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+    "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt",
+    "domrfbank.ru_blog_chto-nuzhno-sdelat-posle-pogasheniya-ipoteki.txt",
+    "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt",
+    "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt",
+    "kvsspb.ru_klientam_shkola_chto-delat-posle-vyplaty-ipoteki.txt",
+    "life.akbars.ru_personal-finance_zhivem-po-zakonu_kak-pravilno-zak.txt",
+    "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt",
+    "mirkvartir.ru_journal_assistant_2021_04_12_kak-pravilno-zakryt.txt",
+    "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt",
+    "navigator-tmn.ru_blog_chek-list-dejstvij-posle-pogasheniya-ipoteki.txt",
+    "novostroy-m.ru_banki_sberbank_programs_voennaya.txt",
+    "raiffeisen.ru_wiki_chto-nuzhno-sdelat-dlya-pogasheniya-ipoteki-i.txt",
+    "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+    "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt",
+    "sberbank.ru_ru_person_credits_home_mil.txt",
+    "sinara.ru_chastnym-licam_blog_kredity_chto-nuzhno-sdelat-pos.txt",
+    "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt",
+    "sravni.ru_bank_sberbank-rossii_ipoteka_voennym.txt",
+    "sravni.ru_ipoteka_info_chto-delat-posle-pogashenija-ipoteki.txt",
+    "uralsib.ru_faq_personal_ipoteka_pogashenie-ipoteki_chto-delat.txt"
+  ]
+}

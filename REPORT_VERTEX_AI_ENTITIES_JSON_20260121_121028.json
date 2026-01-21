@@ -1,0 +1,2416 @@
+{
+  "files_processed": 9,
+  "files_successful": 9,
+  "all_entities": {
+    "мобильное приложение": {
+      "name": "Мобильное приложение",
+      "type": "PRODUCT",
+      "total_count": 2,
+      "sentiments": [
+        "positive"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "qr-код": {
+      "name": "QR-код",
+      "type": "PRODUCT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "военная ипотека": {
+      "name": "военная ипотека",
+      "type": "PRODUCT",
+      "total_count": 12,
+      "sentiments": [
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt",
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    "сбербанк": {
+      "name": "Сбербанк",
+      "type": "ORGANIZATION",
+      "total_count": 37,
+      "sentiments": [
+        "neutral",
+        "negative",
+        "neutral",
+        "neutral",
+        "negative"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt",
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt",
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt",
+        "sberbank.ru_ru_person_credits_home_mil.txt"
+      ]
+    },
+    "ипотека": {
+      "name": "Ипотека",
+      "type": "PRODUCT",
+      "total_count": 36,
+      "sentiments": [
+        "neutral",
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt"
+      ]
+    },
+    "рефинансирование": {
+      "name": "Рефинансирование",
+      "type": "CONCEPT",
+      "total_count": 6,
+      "sentiments": [
+        "neutral",
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "банки.ру": {
+      "name": "Банки.ру",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "кубань кредит": {
+      "name": "Кубань Кредит",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "альфа-банк": {
+      "name": "Альфа-Банк",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "совкомбанк": {
+      "name": "Совкомбанк",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "азиатско-тихоокеанский банк": {
+      "name": "Азиатско-Тихоокеанский банк",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "банк «приморье»": {
+      "name": "Банк «Приморье»",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "банк финсервис": {
+      "name": "Банк Финсервис",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "банк дом.рф": {
+      "name": "Банк ДОМ.РФ",
+      "type": "ORGANIZATION",
+      "total_count": 2,
+      "sentiments": [
+        "neutral",
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "вбрр": {
+      "name": "ВБРР",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "примсоцбанк": {
+      "name": "Примсоцбанк",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "сберстрахование": {
+      "name": "Сберстрахование",
+      "type": "ORGANIZATION",
+      "total_count": 3,
+      "sentiments": [
+        "positive"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "е-ва мария в.": {
+      "name": "Е-ва Мария В.",
+      "type": "PERSON",
+      "total_count": 1,
+      "sentiments": [
+        "positive"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "домклик": {
+      "name": "Домклик",
+      "type": "PRODUCT",
+      "total_count": 3,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "дмитрий т-в": {
+      "name": "Дмитрий Т-в",
+      "type": "PERSON",
+      "total_count": 1,
+      "sentiments": [
+        "positive"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "шоссе энтузиастов 14": {
+      "name": "Шоссе Энтузиастов 14",
+      "type": "LOCATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "москва": {
+      "name": "Москва",
+      "type": "LOCATION",
+      "total_count": 3,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "ивантеевка": {
+      "name": "Ивантеевка",
+      "type": "LOCATION",
+      "total_count": 2,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "хлебозаводская, 30": {
+      "name": "Хлебозаводская, 30",
+      "type": "LOCATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "виктория": {
+      "name": "Виктория",
+      "type": "PERSON",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "с-ой в.о.": {
+      "name": "С-ой В.О.",
+      "type": "PERSON",
+      "total_count": 1,
+      "sentiments": [
+        "positive"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "нис": {
+      "name": "НИС",
+      "type": "ORGANIZATION",
+      "total_count": 5,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "втб": {
+      "name": "ВТБ",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "каско": {
+      "name": "Каско",
+      "type": "PRODUCT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "дмс": {
+      "name": "ДМС",
+      "type": "PRODUCT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "осаго": {
+      "name": "ОСАГО",
+      "type": "PRODUCT",
+      "total_count": 4,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "газпром": {
+      "name": "Газпром",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "цб": {
+      "name": "ЦБ",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "мфо": {
+      "name": "МФО",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "кбм": {
+      "name": "КБМ",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "е-осаго": {
+      "name": "е-ОСАГО",
+      "type": "PRODUCT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "абсолют банк": {
+      "name": "Абсолют Банк",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    "специальная программа": {
+      "name": "специальная программа",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "целевой": {
+      "name": "целевой",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "особые условия": {
+      "name": "особые условия",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "срок": {
+      "name": "срок",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "сумма": {
+      "name": "сумма",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "процент": {
+      "name": "процент",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "категория заемщика": {
+      "name": "категория заемщика",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "семейная ипотека": {
+      "name": "семейная ипотека",
+      "type": "PRODUCT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "для it специалистов": {
+      "name": "для IT специалистов",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "для иностранных граждан": {
+      "name": "для иностранных граждан",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "для молодой семьи": {
+      "name": "для молодой семьи",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "социальная": {
+      "name": "социальная",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "для пенсионеров": {
+      "name": "для пенсионеров",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "с господдержкой": {
+      "name": "с господдержкой",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "под материнский капитал": {
+      "name": "под материнский капитал",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "многодетным семьям": {
+      "name": "многодетным семьям",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "льготная": {
+      "name": "льготная",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на однокомнатную квартиру": {
+      "name": "на однокомнатную квартиру",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на двухкомнатную квартиру": {
+      "name": "на двухкомнатную квартиру",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на деревянный дом": {
+      "name": "на деревянный дом",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на дачу": {
+      "name": "на дачу",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на долю в квартире": {
+      "name": "на долю в квартире",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на апартаменты": {
+      "name": "на апартаменты",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на машиноместо": {
+      "name": "на машиноместо",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на готовое жилье": {
+      "name": "на готовое жилье",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на улучшение жилищных условий": {
+      "name": "на улучшение жилищных условий",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на квартиру": {
+      "name": "на квартиру",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на вторичное жилье": {
+      "name": "на вторичное жилье",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на новостройку": {
+      "name": "на новостройку",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на строительство дома": {
+      "name": "на строительство дома",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на комнату": {
+      "name": "на комнату",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "коммерческая": {
+      "name": "коммерческая",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на участок": {
+      "name": "на участок",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на ремонт": {
+      "name": "на ремонт",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на загородный дом": {
+      "name": "на загородный дом",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "зарплатным клиентам": {
+      "name": "зарплатным клиентам",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "для малоимущих семей": {
+      "name": "для малоимущих семей",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "для студентов": {
+      "name": "для студентов",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "для ип": {
+      "name": "для ИП",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "с плохой кредитной историей": {
+      "name": "с плохой кредитной историей",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "negative"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "самозанятым": {
+      "name": "самозанятым",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "без поручителей": {
+      "name": "без поручителей",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "с первоначальным взносом 30%": {
+      "name": "с первоначальным взносом 30%",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "с первоначальным взносом 50%": {
+      "name": "с первоначальным взносом 50%",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "при рождении 2 ребенка": {
+      "name": "при рождении 2 ребенка",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "без кредитной истории": {
+      "name": "без кредитной истории",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "онлайн-заявка": {
+      "name": "онлайн-заявка",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "калькулятор досрочного погашения": {
+      "name": "калькулятор досрочного погашения",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "без первоначального взноса": {
+      "name": "без первоначального взноса",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "калькулятор рефинансирования": {
+      "name": "калькулятор рефинансирования",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "выгодная": {
+      "name": "выгодная",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "positive"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "без подтверждения дохода": {
+      "name": "без подтверждения дохода",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "под залог": {
+      "name": "под залог",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "по двум документам": {
+      "name": "по двум документам",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "с первоначальным взносом 10%": {
+      "name": "с первоначальным взносом 10%",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 3 года": {
+      "name": "на 3 года",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 1 год": {
+      "name": "на 1 год",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 2 года": {
+      "name": "на 2 года",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 4 года": {
+      "name": "на 4 года",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 7 лет": {
+      "name": "на 7 лет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 21 год": {
+      "name": "на 21 год",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 24 года": {
+      "name": "на 24 года",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 25 лет": {
+      "name": "на 25 лет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 11 лет": {
+      "name": "на 11 лет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 12 лет": {
+      "name": "на 12 лет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 13 лет": {
+      "name": "на 13 лет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 18 лет": {
+      "name": "на 18 лет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 6 лет": {
+      "name": "на 6 лет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 8 лет": {
+      "name": "на 8 лет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 9 лет": {
+      "name": "на 9 лет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 5 лет": {
+      "name": "на 5 лет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 10 лет": {
+      "name": "на 10 лет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 15 лет": {
+      "name": "на 15 лет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 20 лет": {
+      "name": "на 20 лет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 30 лет": {
+      "name": "на 30 лет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 1 000 000 рублей": {
+      "name": "на 1 000 000 рублей",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "на 2 000 000 рублей": {
+      "name": "на 2 000 000 рублей",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "под 7%": {
+      "name": "под 7%",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "под 8%": {
+      "name": "под 8%",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "под 10%": {
+      "name": "под 10%",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "под 4%": {
+      "name": "под 4%",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "под 5%": {
+      "name": "под 5%",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "под 6%": {
+      "name": "под 6%",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "для моряков": {
+      "name": "для моряков",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "беременным": {
+      "name": "беременным",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    "финуслуги": {
+      "name": "Финуслуги",
+      "type": "PRODUCT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "россия": {
+      "name": "Россия",
+      "type": "LOCATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "центральная европа": {
+      "name": "Центральная Европа",
+      "type": "LOCATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "восточная европа": {
+      "name": "Восточная Европа",
+      "type": "LOCATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "елена": {
+      "name": "Елена",
+      "type": "PERSON",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "федеральная антимонопольная служба (фас)": {
+      "name": "Федеральная антимонопольная служба (ФАС)",
+      "type": "ORGANIZATION",
+      "total_count": 3,
+      "sentiments": [
+        "negative"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "дарья": {
+      "name": "Дарья",
+      "type": "PERSON",
+      "total_count": 1,
+      "sentiments": [
+        "negative"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "владислав": {
+      "name": "Владислав",
+      "type": "PERSON",
+      "total_count": 1,
+      "sentiments": [
+        "negative"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "кристина": {
+      "name": "Кристина",
+      "type": "PERSON",
+      "total_count": 1,
+      "sentiments": [
+        "negative"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "анастасия": {
+      "name": "Анастасия",
+      "type": "PERSON",
+      "total_count": 1,
+      "sentiments": [
+        "negative"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "виталий": {
+      "name": "Виталий",
+      "type": "PERSON",
+      "total_count": 1,
+      "sentiments": [
+        "negative"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "домклик плюс": {
+      "name": "Домклик Плюс",
+      "type": "PRODUCT",
+      "total_count": 9,
+      "sentiments": [
+        "negative"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "okko": {
+      "name": "Okko",
+      "type": "PRODUCT",
+      "total_count": 1,
+      "sentiments": [
+        "negative"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "сберпрайм": {
+      "name": "Сберпрайм",
+      "type": "PRODUCT",
+      "total_count": 1,
+      "sentiments": [
+        "negative"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "фас россии": {
+      "name": "ФАС России",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "negative"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "правительство рф": {
+      "name": "Правительство РФ",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "верховный суд рф": {
+      "name": "Верховный суд РФ",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "александр": {
+      "name": "Александр",
+      "type": "PERSON",
+      "total_count": 1,
+      "sentiments": [
+        "negative"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "сберфест": {
+      "name": "Сберфест",
+      "type": "EVENT",
+      "total_count": 1,
+      "sentiments": [
+        "negative"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "2024 год": {
+      "name": "2024 год",
+      "type": "EVENT",
+      "total_count": 2,
+      "sentiments": [
+        "negative"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "2026 год": {
+      "name": "2026 год",
+      "type": "EVENT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    "сумма кредита": {
+      "name": "сумма кредита",
+      "type": "CONCEPT",
+      "total_count": 3,
+      "sentiments": [
+        "neutral",
+        "neutral"
+      ],
+      "files": [
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt",
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    "300000 - 1725000": {
+      "name": "300000 - 1725000",
+      "type": "QUANTITY",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt"
+      ]
+    },
+    "срок кредита": {
+      "name": "срок кредита",
+      "type": "CONCEPT",
+      "total_count": 2,
+      "sentiments": [
+        "neutral",
+        "neutral"
+      ],
+      "files": [
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt",
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    "1 год": {
+      "name": "1 год",
+      "type": "DURATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt"
+      ]
+    },
+    "25 лет": {
+      "name": "25 лет",
+      "type": "DURATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt"
+      ]
+    },
+    "срок рассмотрения заявки": {
+      "name": "срок рассмотрения заявки",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt"
+      ]
+    },
+    "до 2 дней": {
+      "name": "до 2 дней",
+      "type": "DURATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt"
+      ]
+    },
+    "полная стоимость кредита": {
+      "name": "полная стоимость кредита",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt"
+      ]
+    },
+    "19.463": {
+      "name": "19.463",
+      "type": "QUANTITY",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt"
+      ]
+    },
+    "23.628%": {
+      "name": "23.628%",
+      "type": "PERCENT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt"
+      ]
+    },
+    "ставка": {
+      "name": "ставка",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt"
+      ]
+    },
+    "от 19.1%": {
+      "name": "от 19.1%",
+      "type": "PERCENT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt"
+      ]
+    },
+    "сумма накоплений": {
+      "name": "сумма накоплений",
+      "type": "CONCEPT",
+      "total_count": 2,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    "маткапитал": {
+      "name": "маткапитал",
+      "type": "CONCEPT",
+      "total_count": 2,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    "стоимость / бюджет": {
+      "name": "стоимость / бюджет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    "досрочное погашение": {
+      "name": "досрочное погашение",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    "процентная ставка": {
+      "name": "процентная ставка",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    "аннуитет": {
+      "name": "аннуитет",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    "растущий": {
+      "name": "растущий",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    "сумма в 2025": {
+      "name": "сумма в 2025",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    "2026 г.": {
+      "name": "2026 г.",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    "переплата по кредиту": {
+      "name": "переплата по кредиту",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    "собственные средства": {
+      "name": "собственные средства",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    "график платежей": {
+      "name": "график платежей",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    "ооо \"молодострой\"": {
+      "name": "ООО \"Молодострой\"",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    "вооруженные силы рф": {
+      "name": "Вооруженные силы РФ",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    "жк «южное пушкино»": {
+      "name": "ЖК «Южное Пушкино»",
+      "type": "LOCATION",
+      "total_count": 2,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    "московская область": {
+      "name": "Московская область",
+      "type": "LOCATION",
+      "total_count": 2,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    "пушкинский район": {
+      "name": "Пушкинский район",
+      "type": "LOCATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    "ростокино": {
+      "name": "Ростокино",
+      "type": "LOCATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    "жк riga hills": {
+      "name": "ЖК Riga Hills",
+      "type": "LOCATION",
+      "total_count": 2,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    "ильинское с/п": {
+      "name": "Ильинское С/П",
+      "type": "LOCATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    "ильинская": {
+      "name": "Ильинская",
+      "type": "LOCATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    "федеральный закон № 353-фз": {
+      "name": "Федеральный закон № 353-ФЗ",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    "инс": {
+      "name": "ИНС",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    " ": {
+      "name": " ",
+      "type": "CONCEPT",
+      "total_count": 37,
+      "sentiments": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "  ": {
+      "name": "  ",
+      "type": "CONCEPT",
+      "total_count": 13,
+      "sentiments": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "300 000 ": {
+      "name": "300 000 ",
+      "type": "QUANTITY",
+      "total_count": 2,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "   ": {
+      "name": "   ",
+      "type": "CONCEPT",
+      "total_count": 10,
+      "sentiments": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "15%": {
+      "name": "15%",
+      "type": "PERCENT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "30%": {
+      "name": "30%",
+      "type": "PERCENT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "3 .": {
+      "name": "3 .",
+      "type": "QUANTITY",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "300 ": {
+      "name": "300 ",
+      "type": "QUANTITY",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "20,1%": {
+      "name": "20,1%",
+      "type": "PERCENT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "    ": {
+      "name": "    ",
+      "type": "CONCEPT",
+      "total_count": 3,
+      "sentiments": [
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "     ": {
+      "name": "     ",
+      "type": "CONCEPT",
+      "total_count": 2,
+      "sentiments": [
+        "neutral",
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "21 ": {
+      "name": "21 ",
+      "type": "DURATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "45 ": {
+      "name": "45 ",
+      "type": "DURATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "       ": {
+      "name": "       ",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "-   ": {
+      "name": "-   ",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    " - ": {
+      "name": " - ",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "900   ": {
+      "name": "900   ",
+      "type": "QUANTITY",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "      ": {
+      "name": "      ",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "8 (800) 555-55-50": {
+      "name": "8 (800) 555-55-50",
+      "type": "PHONE_NUMBER",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "        ": {
+      "name": "        ",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt"
+      ]
+    },
+    "национальный уц минцифры россии": {
+      "name": "Национальный УЦ Минцифры России",
+      "type": "ORGANIZATION",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "sberbank.ru_ru_person_credits_home_mil.txt"
+      ]
+    },
+    "900": {
+      "name": "900",
+      "type": "NUMBER",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "sberbank.ru_ru_person_credits_home_mil.txt"
+      ]
+    },
+    "+74955005550": {
+      "name": "+74955005550",
+      "type": "PHONE_NUMBER",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "sberbank.ru_ru_person_credits_home_mil.txt"
+      ]
+    },
+    "support id": {
+      "name": "Support ID",
+      "type": "OTHER",
+      "total_count": 2,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "sberbank.ru_ru_person_credits_home_mil.txt"
+      ]
+    },
+    "gosuslugi.ru": {
+      "name": "gosuslugi.ru",
+      "type": "URL",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "sberbank.ru_ru_person_credits_home_mil.txt"
+      ]
+    },
+    "sberbank.com": {
+      "name": "sberbank.com",
+      "type": "URL",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "sberbank.ru_ru_person_credits_home_mil.txt"
+      ]
+    },
+    "форма обратной связи": {
+      "name": "форма обратной связи",
+      "type": "CONCEPT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "sravni.ru_bank_sberbank-rossii_ipoteka_voennym.txt"
+      ]
+    },
+    "8034205403433271698": {
+      "name": "8034205403433271698",
+      "type": "PRODUCT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "sravni.ru_bank_sberbank-rossii_ipoteka_voennym.txt"
+      ]
+    },
+    "1768986431": {
+      "name": "1768986431",
+      "type": "PRODUCT",
+      "total_count": 1,
+      "sentiments": [
+        "neutral"
+      ],
+      "files": [
+        "sravni.ru_bank_sberbank-rossii_ipoteka_voennym.txt"
+      ]
+    }
+  },
+  "results": []
+}

@@ -1,0 +1,139 @@
+{
+  "total_files": 9,
+  "total_words": 3833,
+  "unique_words": 1552,
+  "total_chars": 32011,
+  "key_terms": {
+    "ипотека": 86,
+    "банк": 64,
+    "кредит": 91,
+    "участник": 1,
+    "СВО": 1,
+    "военный": 18,
+    "ставка": 23,
+    "процент": 14,
+    "вне сок": 2,
+    "условие": 0,
+    "льгота": 7,
+    "рублей": 13,
+    "жилье": 20,
+    "документ": 14,
+    "требование": 4
+  },
+  "top_words": {
+    "ипотека": 42,
+    "калькулятор": 33,
+    "лет": 31,
+    "онлайн": 31,
+    "банк": 30,
+    "ипотеки": 28,
+    "под": 23,
+    "карты": 23,
+    "кредита": 22,
+    "кредит": 22,
+    "сбербанк": 21,
+    "срок": 18,
+    "все": 15,
+    "займ": 14,
+    "карту": 14,
+    "кредитные": 14,
+    "домклик": 13,
+    "осаго": 13,
+    "нас": 13,
+    "года": 12,
+    "счет": 12,
+    "рко": 12,
+    "рефинансирование": 11,
+    "сбербанка": 11,
+    "недвижимости": 11,
+    "банки": 10,
+    "банке": 10,
+    "акции": 10,
+    "рублей": 10,
+    "залог": 10,
+    "ипотеку": 9,
+    "сумма": 9,
+    "ставка": 9,
+    "можно": 9,
+    "год": 9,
+    "стоимость": 9,
+    "военная": 9,
+    "страхование": 9,
+    "просто": 9,
+    "ставки": 8,
+    "жилье": 8,
+    "дом": 8,
+    "чтобы": 8,
+    "жилья": 8,
+    "взноса": 8,
+    "кбм": 8,
+    "карта": 8,
+    "расчетный": 8,
+    "взнос": 7,
+    "получения": 7
+  },
+  "topics": {
+    "Условия ипотеки": 154,
+    "Категории получателей": 8,
+    "Банки и услуги": 168,
+    "Жилищное обеспечение": 40,
+    "Льготы и поддержка": 7,
+    "Документы и требования": 23
+  },
+  "files_info": [
+    {
+      "filename": "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+      "words": 1773,
+      "chars": 12785,
+      "size_kb": 12.4853515625
+    },
+    {
+      "filename": "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt",
+      "words": 217,
+      "chars": 1295,
+      "size_kb": 1.2646484375
+    },
+    {
+      "filename": "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt",
+      "words": 1584,
+      "chars": 11068,
+      "size_kb": 10.80859375
+    },
+    {
+      "filename": "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt",
+      "words": 41,
+      "chars": 240,
+      "size_kb": 0.234375
+    },
+    {
+      "filename": "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt",
+      "words": 122,
+      "chars": 902,
+      "size_kb": 0.880859375
+    },
+    {
+      "filename": "novostroy-m.ru_banki_sberbank_programs_voennaya.txt",
+      "words": 353,
+      "chars": 2550,
+      "size_kb": 2.490234375
+    },
+    {
+      "filename": "rosvoenipoteka.ru_prgramms_kreditnie_programmi_ipotechnoe_kreditovan.txt",
+      "words": 335,
+      "chars": 2582,
+      "size_kb": 2.521484375
+    },
+    {
+      "filename": "sberbank.ru_ru_person_credits_home_mil.txt",
+      "words": 63,
+      "chars": 480,
+      "size_kb": 0.46875
+    },
+    {
+      "filename": "sravni.ru_bank_sberbank-rossii_ipoteka_voennym.txt",
+      "words": 12,
+      "chars": 109,
+      "size_kb": 0.1064453125
+    }
+  ]
+}

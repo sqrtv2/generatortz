@@ -1,0 +1,10 @@
+{
+  "headings_file": null,
+  "vertex_ai_file": "vertex_ai_entities.json",
+  "google_nlp_file": "google_nlp_entities_analysis.json",
+  "word2vec_file": "WORD2VEC_ANALYSIS_REPORT.txt",
+  "keywords_file": "keywords.txt",
+  "ngram_file": "ngram_analysis.json",
+  "output_file": "CONTENT_STRUCTURE.txt",
+  "_comment": "Просто заполните пути к вашим файлам и запустите: python3 generate_content_structure.py"
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NLP Pipeline — Задание</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero__content">
+        <h1>Задание: {{ job.name }}</h1>
+        <p>Статус: <span id="status">{{ job.status }}</span></p>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="card">
+        <h2>Входные данные</h2>
+        <div class="grid">
+          <div>
+            <h3>URL-адреса</h3>
+            <pre>{{ job.urls }}</pre>
+          </div>
+          <div>
+            <h3>Ключевые фразы</h3>
+            <pre>{{ job.keywords }}</pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Прогресс</h2>
+        <div class="progress">
+          <div id="progress-bar" class="progress__bar" style="width: {{ job.progress }}%"></div>
+        </div>
+        <div class="progress__label"><span id="progress-value">{{ job.progress }}</span>%</div>
+      </section>
+
+      <section class="card" id="result-card" style="display: none;">
+        <h2>ТЗ</h2>
+        <div class="output">
+          <pre id="result-text"></pre>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Лог выполнения</h2>
+        <div class="output">
+          <pre id="log-text">{{ job.log }}</pre>
+        </div>
+      </section>
+
+      <section class="card">
+        <a href="{{ url_for('index') }}">← Вернуться</a>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const jobId = {{ job.id }};
+    const statusEl = document.getElementById('status');
+    const progressBar = document.getElementById('progress-bar');
+    const progressValue = document.getElementById('progress-value');
+    const logText = document.getElementById('log-text');
+    const resultCard = document.getElementById('result-card');
+    const resultText = document.getElementById('result-text');
+
+    async function poll() {
+      const res = await fetch(`/progress/${jobId}`);
+      if (!res.ok) return;
+      const data = await res.json();
+      statusEl.textContent = data.status;
+      progressBar.style.width = `${data.progress}%`;
+      progressValue.textContent = data.progress;
+      logText.textContent = data.log || '';
+      if (data.status === 'done') {
+        resultCard.style.display = 'block';
+        resultText.textContent = data.result || '';
+      }
+      if (data.status === 'running' || data.status === 'queued') {
+        setTimeout(poll, 2000);
+      }
+    }
+
+    poll();
+  </script>
+</body>
+</html>

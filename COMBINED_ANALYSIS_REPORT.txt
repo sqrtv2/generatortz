@@ -1,0 +1,173 @@
+================================================================================
+🔬 КОМБИНИРОВАННЫЙ АНАЛИЗ СУЩНОСТЕЙ
+Google Cloud Natural Language API + Google Vertex AI (Gemini 2.0 Flash)
+================================================================================
+
+📅 Дата анализа: 21.01.2026 15:17:47
+
+================================================================================
+📊 СТАТИСТИКА
+================================================================================
+
+Файлов обработано:
+  • Google Cloud NLP: 22
+  • Google Vertex AI: 22
+
+Найдено сущностей:
+  • Google Cloud NLP: 99 уникальных имен (в ТОП)
+  • Google Cloud NLP (всего): 2206 уникальных сущностей
+  • Google Vertex AI: 268 уникальных
+  • ✅ Общие (подтвержденные): 21
+  • ❍ Только Google NLP: 78
+  • ❍ Только Vertex AI: 247
+
+================================================================================
+🏆 ТОП-20 СУЩНОСТЕЙ (ПОДТВЕРЖДЕНЫ ОБЕИМИ СИСТЕМАМИ)
+================================================================================
+
+ 1. ипотека                            
+     Google NLP:  44x (OTHER          )
+     Vertex AI: 202x (CONCEPT        ) | Тональность: neutral
+     💪 Общее упоминаний: 246x (Salience: 0.0055)
+
+ 2. Банк                               
+     Google NLP:  63x (ORGANIZATION   )
+     Vertex AI:  79x (ORGANIZATION   ) | Тональность: neutral
+     💪 Общее упоминаний: 142x (Salience: 0.0036)
+
+ 3. обременение                        
+     Google NLP:  52x (EVENT          )
+     Vertex AI:  61x (CONCEPT        ) | Тональность: neutral
+     💪 Общее упоминаний: 113x (Salience: 0.0056)
+
+ 4. кредит                             
+     Google NLP:  43x (OTHER          )
+     Vertex AI:  45x (CONCEPT        ) | Тональность: neutral
+     💪 Общее упоминаний: 88x (Salience: 0.0050)
+
+ 5. Росреестр                          
+     Google NLP:  27x (OTHER          )
+     Vertex AI:  42x (ORGANIZATION   ) | Тональность: neutral
+     💪 Общее упоминаний: 69x (Salience: 0.0027)
+
+ 6. документы                          
+     Google NLP:  53x (OTHER          )
+     Vertex AI:  10x (CONCEPT        ) | Тональность: neutral
+     💪 Общее упоминаний: 63x (Salience: 0.0041)
+
+ 7. Сбербанк                           
+     Google NLP:  24x (ORGANIZATION   )
+     Vertex AI:  38x (ORGANIZATION   ) | Тональность: neutral
+     💪 Общее упоминаний: 62x (Salience: 0.0023)
+
+ 8. закладная                          
+     Google NLP:  13x (OTHER          )
+     Vertex AI:  32x (CONCEPT        ) | Тональность: neutral
+     💪 Общее упоминаний: 45x (Salience: 0.0041)
+
+ 9. МФЦ                                
+     Google NLP:  22x (OTHER          )
+     Vertex AI:  20x (ORGANIZATION   ) | Тональность: neutral
+     💪 Общее упоминаний: 42x (Salience: 0.0025)
+
+10. доли                               
+     Google NLP:  27x (OTHER          )
+     Vertex AI:   7x (CONCEPT        ) | Тональность: neutral
+     💪 Общее упоминаний: 34x (Salience: 0.0038)
+
+11. недвижимость                       
+     Google NLP:  12x (LOCATION       )
+     Vertex AI:  19x (CONCEPT        ) | Тональность: neutral
+     💪 Общее упоминаний: 31x (Salience: 0.0040)
+
+12. заемщик                            
+     Google NLP:   9x (PERSON         )
+     Vertex AI:  18x (PERSON         ) | Тональность: neutral
+     💪 Общее упоминаний: 27x (Salience: 0.0050)
+
+13. залог                              
+     Google NLP:  18x (OTHER          )
+     Vertex AI:   6x (CONCEPT        ) | Тональность: neutral
+     💪 Общее упоминаний: 24x (Salience: 0.0039)
+
+14. Рефинансирование                   
+     Google NLP:  11x (EVENT          )
+     Vertex AI:   6x (CONCEPT        ) | Тональность: neutral
+     💪 Общее упоминаний: 17x (Salience: 0.0037)
+
+15. долг                               
+     Google NLP:   8x (OTHER          )
+     Vertex AI:   8x (CONCEPT        ) | Тональность: negative
+     💪 Общее упоминаний: 16x (Salience: 0.0070)
+
+16. сумма                              
+     Google NLP:  14x (OTHER          )
+     Vertex AI:   1x (CONCEPT        ) | Тональность: neutral
+     💪 Общее упоминаний: 15x (Salience: 0.0070)
+
+17. стоимость                          
+     Google NLP:  12x (OTHER          )
+     Vertex AI:   2x (CONCEPT        ) | Тональность: neutral
+     💪 Общее упоминаний: 14x (Salience: 0.0161)
+
+18. Ставка                             
+     Google NLP:  10x (OTHER          )
+     Vertex AI:   1x (CONCEPT        ) | Тональность: neutral
+     💪 Общее упоминаний: 11x (Salience: 0.0149)
+
+19. дом                                
+     Google NLP:   5x (LOCATION       )
+     Vertex AI:   2x (LOCATION       ) | Тональность: neutral
+     💪 Общее упоминаний: 7x (Salience: 0.0098)
+
+20. JavaScript                         
+     Google NLP:   2x (OTHER          )
+     Vertex AI:   2x (PRODUCT        ) | Тональность: neutral
+     💪 Общее упоминаний: 4x (Salience: 0.0448)
+
+================================================================================
+🔹 ТОП-10 СУЩНОСТЕЙ ТОЛЬКО GOOGLE CLOUD NLP
+================================================================================
+
+ 1. ипотеки                                  | 127x | OTHER           | Sal: 0.0048
+ 2. кредита                                  |  73x | OTHER           | Sal: 0.0091
+ 3. погашения                                |  67x | EVENT           | Sal: 0.0066
+ 4. Банка                                    |  67x | ORGANIZATION    | Sal: 0.0037
+ 5. обременения                              |  57x | OTHER           | Sal: 0.0042
+ 6. недвижимости                             |  55x | LOCATION        | Sal: 0.0028
+ 7. ипотеку                                  |  43x | OTHER           | Sal: 0.0052
+ 8. квартиры                                 |  36x | LOCATION        | Sal: 0.0026
+ 9. погашении                                |  35x | EVENT           | Sal: 0.0046
+10. долга                                    |  33x | OTHER           | Sal: 0.0064
+
+================================================================================
+🔹 ТОП-10 СУЩНОСТЕЙ ТОЛЬКО GOOGLE VERTEX AI
+================================================================================
+
+ 1.                                          |  29x | CONCEPT         | neutral
+ 2. квартира                                 |  26x | LOCATION        | neutral
+ 3. страховка                                |  25x | CONCEPT         | neutral
+ 4. ЕГРН                                     |  23x | ORGANIZATION    | neutral
+ 5. материнский капитал                      |  18x | CONCEPT         | neutral
+ 6. доля                                     |  15x | CONCEPT         | neutral
+ 7. Военная ипотека                          |  11x | PRODUCT         | neutral
+ 8. ипотечный кредит                         |  10x | CONCEPT         | neutral
+ 9. Госуслуги                                |   8x | ORGANIZATION    | neutral
+10. Домклик Плюс                             |   8x | PRODUCT         | negative
+
+================================================================================
+💡 ВЫВОДЫ И РЕКОМЕНДАЦИИ
+================================================================================
+
+✅ Уровень подтверждения сущностей: 6.1%
+
+• Обе системы подтвердили: 21 сущностей
+  (высокая надежность результатов)
+
+• Google Cloud NLP добавил: 78 уникальных сущностей в ТОП
+  (специализирован на грамматическом анализе и выделении сущностей)
+
+• Vertex AI (Gemini 2.0) добавил: 247 уникальных сущностей
+  (превосходит в понимании контекста и анализе тональности)
+
+• Общий пул уникальных сущностей: 346

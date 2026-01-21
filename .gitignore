@@ -1,0 +1,9 @@
+# Secrets
+key.json
+
+# Local data
+tasks.db
+
+# Python cache
+__pycache__/
+*.pyc

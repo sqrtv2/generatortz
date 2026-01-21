@@ -1,0 +1,1512 @@
+{
+  "total_files": 22,
+  "total_entities": 167,
+  "filtered_min_mentions": 6,
+  "filtered_entities": [
+    {
+      "name": "росреестр",
+      "type": "ORG",
+      "mentions": 51,
+      "files": [
+        "atb.su_blog_ipoteka_chto-delat-posle-pogasheniya-ipoteki.txt",
+        "domrfbank.ru_blog_chto-nuzhno-sdelat-posle-pogasheniya-ipoteki.txt",
+        "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt",
+        "kvsspb.ru_klientam_shkola_chto-delat-posle-vyplaty-ipoteki.txt",
+        "life.akbars.ru_personal-finance_zhivem-po-zakonu_kak-pravilno-zak.txt",
+        "mirkvartir.ru_journal_assistant_2021_04_12_kak-pravilno-zakryt.txt",
+        "navigator-tmn.ru_blog_chek-list-dejstvij-posle-pogasheniya-ipoteki.txt",
+        "raiffeisen.ru_wiki_chto-nuzhno-sdelat-dlya-pogasheniya-ipoteki-i.txt",
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt",
+        "sinara.ru_chastnym-licam_blog_kredity_chto-nuzhno-sdelat-pos.txt",
+        "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt",
+        "uralsib.ru_faq_personal_ipoteka_pogashenie-ipoteki_chto-delat.txt"
+      ]
+    },
+    {
+      "name": "сбербанк",
+      "type": "ORG",
+      "mentions": 35,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt",
+        "kvsspb.ru_klientam_shkola_chto-delat-posle-vyplaty-ipoteki.txt",
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt",
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt",
+        "sberbank.ru_ru_person_credits_home_mil.txt"
+      ]
+    },
+    {
+      "name": "егрн",
+      "type": "ORG",
+      "mentions": 24,
+      "files": [
+        "atb.su_blog_ipoteka_chto-delat-posle-pogasheniya-ipoteki.txt",
+        "domrfbank.ru_blog_chto-nuzhno-sdelat-posle-pogasheniya-ipoteki.txt",
+        "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt",
+        "kvsspb.ru_klientam_shkola_chto-delat-posle-vyplaty-ipoteki.txt",
+        "mirkvartir.ru_journal_assistant_2021_04_12_kak-pravilno-zakryt.txt",
+        "navigator-tmn.ru_blog_chek-list-dejstvij-posle-pogasheniya-ipoteki.txt",
+        "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt",
+        "uralsib.ru_faq_personal_ipoteka_pogashenie-ipoteki_chto-delat.txt"
+      ]
+    },
+    {
+      "name": "мфц",
+      "type": "ORG",
+      "mentions": 21,
+      "files": [
+        "atb.su_blog_ipoteka_chto-delat-posle-pogasheniya-ipoteki.txt",
+        "domrfbank.ru_blog_chto-nuzhno-sdelat-posle-pogasheniya-ipoteki.txt",
+        "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt",
+        "kvsspb.ru_klientam_shkola_chto-delat-posle-vyplaty-ipoteki.txt",
+        "life.akbars.ru_personal-finance_zhivem-po-zakonu_kak-pravilno-zak.txt",
+        "mirkvartir.ru_journal_assistant_2021_04_12_kak-pravilno-zakryt.txt",
+        "raiffeisen.ru_wiki_chto-nuzhno-sdelat-dlya-pogasheniya-ipoteki-i.txt",
+        "sinara.ru_chastnym-licam_blog_kredity_chto-nuzhno-sdelat-pos.txt",
+        "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt",
+        "uralsib.ru_faq_personal_ipoteka_pogashenie-ipoteki_chto-delat.txt"
+      ]
+    },
+    {
+      "name": "россия",
+      "type": "LOC",
+      "mentions": 13,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+        "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt",
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt",
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt",
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt",
+        "sberbank.ru_ru_person_credits_home_mil.txt",
+        "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt"
+      ]
+    },
+    {
+      "name": "рф",
+      "type": "LOC",
+      "mentions": 11,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt",
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt",
+        "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt"
+      ]
+    },
+    {
+      "name": "банк",
+      "type": "ORG",
+      "mentions": 9,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt",
+        "uralsib.ru_faq_personal_ipoteka_pogashenie-ipoteki_chto-delat.txt"
+      ]
+    },
+    {
+      "name": "москва",
+      "type": "LOC",
+      "mentions": 8,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "кредитный",
+      "type": "ORG",
+      "mentions": 6,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "росреестр",
+      "type": "ORG",
+      "mentions": 51,
+      "files": [
+        "atb.su_blog_ipoteka_chto-delat-posle-pogasheniya-ipoteki.txt",
+        "domrfbank.ru_blog_chto-nuzhno-sdelat-posle-pogasheniya-ipoteki.txt",
+        "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt",
+        "kvsspb.ru_klientam_shkola_chto-delat-posle-vyplaty-ipoteki.txt",
+        "life.akbars.ru_personal-finance_zhivem-po-zakonu_kak-pravilno-zak.txt",
+        "mirkvartir.ru_journal_assistant_2021_04_12_kak-pravilno-zakryt.txt",
+        "navigator-tmn.ru_blog_chek-list-dejstvij-posle-pogasheniya-ipoteki.txt",
+        "raiffeisen.ru_wiki_chto-nuzhno-sdelat-dlya-pogasheniya-ipoteki-i.txt",
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt",
+        "sinara.ru_chastnym-licam_blog_kredity_chto-nuzhno-sdelat-pos.txt",
+        "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt",
+        "uralsib.ru_faq_personal_ipoteka_pogashenie-ipoteki_chto-delat.txt"
+      ]
+    },
+    {
+      "name": "сбербанк",
+      "type": "ORG",
+      "mentions": 35,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt",
+        "kvsspb.ru_klientam_shkola_chto-delat-posle-vyplaty-ipoteki.txt",
+        "mainfin.ru_bank_sberbank_kredity_563-voennaa-ipoteka.txt",
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt",
+        "sberbank.ru_ru_person_credits_home_mil.txt"
+      ]
+    },
+    {
+      "name": "егрн",
+      "type": "ORG",
+      "mentions": 24,
+      "files": [
+        "atb.su_blog_ipoteka_chto-delat-posle-pogasheniya-ipoteki.txt",
+        "domrfbank.ru_blog_chto-nuzhno-sdelat-posle-pogasheniya-ipoteki.txt",
+        "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt",
+        "kvsspb.ru_klientam_shkola_chto-delat-posle-vyplaty-ipoteki.txt",
+        "mirkvartir.ru_journal_assistant_2021_04_12_kak-pravilno-zakryt.txt",
+        "navigator-tmn.ru_blog_chek-list-dejstvij-posle-pogasheniya-ipoteki.txt",
+        "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt",
+        "uralsib.ru_faq_personal_ipoteka_pogashenie-ipoteki_chto-delat.txt"
+      ]
+    },
+    {
+      "name": "мфц",
+      "type": "ORG",
+      "mentions": 21,
+      "files": [
+        "atb.su_blog_ipoteka_chto-delat-posle-pogasheniya-ipoteki.txt",
+        "domrfbank.ru_blog_chto-nuzhno-sdelat-posle-pogasheniya-ipoteki.txt",
+        "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt",
+        "kvsspb.ru_klientam_shkola_chto-delat-posle-vyplaty-ipoteki.txt",
+        "life.akbars.ru_personal-finance_zhivem-po-zakonu_kak-pravilno-zak.txt",
+        "mirkvartir.ru_journal_assistant_2021_04_12_kak-pravilno-zakryt.txt",
+        "raiffeisen.ru_wiki_chto-nuzhno-sdelat-dlya-pogasheniya-ipoteki-i.txt",
+        "sinara.ru_chastnym-licam_blog_kredity_chto-nuzhno-sdelat-pos.txt",
+        "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt",
+        "uralsib.ru_faq_personal_ipoteka_pogashenie-ipoteki_chto-delat.txt"
+      ]
+    },
+    {
+      "name": "россия",
+      "type": "LOC",
+      "mentions": 13,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+        "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt",
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt",
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt",
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt",
+        "sberbank.ru_ru_person_credits_home_mil.txt",
+        "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt"
+      ]
+    },
+    {
+      "name": "рф",
+      "type": "LOC",
+      "mentions": 11,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt",
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt",
+        "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt"
+      ]
+    },
+    {
+      "name": "банк",
+      "type": "ORG",
+      "mentions": 9,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt",
+        "uralsib.ru_faq_personal_ipoteka_pogashenie-ipoteki_chto-delat.txt"
+      ]
+    },
+    {
+      "name": "москва",
+      "type": "LOC",
+      "mentions": 8,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "кредитный",
+      "type": "ORG",
+      "mentions": 6,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "госуслуга",
+      "type": "ORG",
+      "mentions": 5,
+      "files": [
+        "atb.su_blog_ipoteka_chto-delat-posle-pogasheniya-ipoteki.txt",
+        "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt",
+        "kvsspb.ru_klientam_shkola_chto-delat-posle-vyplaty-ipoteki.txt",
+        "navigator-tmn.ru_blog_chek-list-dejstvij-posle-pogasheniya-ipoteki.txt",
+        "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt"
+      ]
+    },
+    {
+      "name": "закладная",
+      "type": "PER",
+      "mentions": 5,
+      "files": [
+        "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt",
+        "life.akbars.ru_personal-finance_zhivem-po-zakonu_kak-pravilno-zak.txt",
+        "raiffeisen.ru_wiki_chto-nuzhno-sdelat-dlya-pogasheniya-ipoteki-i.txt",
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "юлия маркин",
+      "type": "PER",
+      "mentions": 4,
+      "files": [
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "нис",
+      "type": "ORG",
+      "mentions": 3,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "рефинансирование",
+      "type": "ORG",
+      "mentions": 3,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "калькулятор",
+      "type": "ORG",
+      "mentions": 3,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "райффайзный банк",
+      "type": "ORG",
+      "mentions": 3,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+        "raiffeisen.ru_wiki_chto-nuzhno-sdelat-dlya-pogasheniya-ipoteki-i.txt"
+      ]
+    },
+    {
+      "name": "сорокин",
+      "type": "PER",
+      "mentions": 3,
+      "files": [
+        "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt"
+      ]
+    },
+    {
+      "name": "сбер",
+      "type": "ORG",
+      "mentions": 3,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "домклик плюс",
+      "type": "ORG",
+      "mentions": 3,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "фас",
+      "type": "ORG",
+      "mentions": 3,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "мой документ",
+      "type": "ORG",
+      "mentions": 3,
+      "files": [
+        "uralsib.ru_faq_personal_ipoteka_pogashenie-ipoteki_chto-delat.txt"
+      ]
+    },
+    {
+      "name": "ивантеевка",
+      "type": "LOC",
+      "mentions": 2,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "под",
+      "type": "LOC",
+      "mentions": 2,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt",
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "накопительный",
+      "type": "PER",
+      "mentions": 2,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "спб",
+      "type": "LOC",
+      "mentions": 2,
+      "files": [
+        "kvsspb.ru_klientam_shkola_chto-delat-posle-vyplaty-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "московский область",
+      "type": "LOC",
+      "mentions": 2,
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    {
+      "name": "жк riga hills",
+      "type": "ORG",
+      "mentions": 2,
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    {
+      "name": "рига хиллс",
+      "type": "LOC",
+      "mentions": 2,
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    {
+      "name": "городской риэлторский центр",
+      "type": "ORG",
+      "mentions": 2,
+      "files": [
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "сочи",
+      "type": "LOC",
+      "mentions": 2,
+      "files": [
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "ассоциация юрист",
+      "type": "ORG",
+      "mentions": 2,
+      "files": [
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "кемерово",
+      "type": "LOC",
+      "mentions": 2,
+      "files": [
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "екатерина ситниковый",
+      "type": "PER",
+      "mentions": 2,
+      "files": [
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "самолёт плюс",
+      "type": "ORG",
+      "mentions": 2,
+      "files": [
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "ольга керро",
+      "type": "PER",
+      "mentions": 2,
+      "files": [
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "азиатско-тихоокеанский банк (ао)",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "atb.su_blog_ipoteka_chto-delat-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "росреестр/мфца",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "atb.su_blog_ipoteka_chto-delat-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "сканировать",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "оценивать",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "подбрать",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "заполнить",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "банки.р кубань кредит ипотека",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "альфа-банк",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "совкомбанк ипотека",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "азиатско-тихоокеанский банк (атб)",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "приморье",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "банк дом.",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "дальневосточный",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "вбрра",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "примсоцбанк",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "сберстрахование оценка быстро",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "благодарность проверяться",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "е-в мария в.",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "домклик дмитрий хотеть",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "домклик",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "шоссе энтузиаст",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "дмитрий т-в",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "хлебозаводский",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "виктория спасибо",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "с-ой в.о.",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "сбербанк (кви)",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "кви",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "онлайн-заявка",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "втб",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "на вторичный рынок ипотека домклик ипотека молодой семья",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "для пенсионер заём",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "мвд",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "абсолют банк калькулятор",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "калькулятор вклад",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "акция газпром акция голубой",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "заём",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "беспроцентный заём рефинансирование кредит кредит",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "курс цб",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "отзыв",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "народный рейтинг мфо статья новость финансовый словарь",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "алкокалькулятор кадастровый",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "скрыть ипотечный страхование е-осаго осаго",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "осаго",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "санкт-петербург каско",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "тинькофф платинум",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "мир",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "альфа-банк ипотека",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "втб ипотека",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "т-банка рко",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "втб рко",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "эквайринг",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "ооо бесплатный",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "ип бесплатный",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "ооо рко",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "точка рко",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "альфа-банк рко",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "промсвязьбанк рко",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "отп банк рко в газпромбанк рко в совкомбанк банковский",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "кредит",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "banki.ru_services_calculators_hypothec_voennaya_ipoteka_sbe.txt"
+      ]
+    },
+    {
+      "name": "для иностранный гражданин рефинансирование для",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    {
+      "name": "социальный для пенсионер с",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    {
+      "name": "льготный на",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    {
+      "name": "коммерческий на",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    {
+      "name": "зарплатный",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    {
+      "name": "самозанятой без",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    {
+      "name": "онлайн-заявка калькулятор",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    {
+      "name": "беременная",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "bankiros.ru_bank_sberbank_ipoteka-dlia-voennyh.txt"
+      ]
+    },
+    {
+      "name": "институт международный экономический связь",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt"
+      ]
+    },
+    {
+      "name": "юлиан сорокин",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt"
+      ]
+    },
+    {
+      "name": "действие",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "finance.rambler.ru_realty_55567292-kak-pravilno-zakryt-ipoteku-i-snya.txt"
+      ]
+    },
+    {
+      "name": "финуслуга открывать",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "центральный",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "восточный европа",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "отзыв рейтинг услуга кредит кредитный карта вклад ипотека дебетовый",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "ао \"банк дом.",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "всё",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "хвалить читать",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "федеральный антимонопольный служба (фас)",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "дарья",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "владислав",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "кристина",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "анастасия",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "виталий",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "сберпрайм",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "верховный суд",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "домклик+",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "александр",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "пф",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "пфр",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "молодой семья",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "для пенсионер социальный по два документ",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "для новостройка",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "финуслуга навести",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "finuslugi.ru_banki_sberbank_ipoteka_teg_voennaya.txt"
+      ]
+    },
+    {
+      "name": "закономерный",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "kvsspb.ru_klientam_shkola_chto-delat-posle-vyplaty-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "гк «квс»",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "kvsspb.ru_klientam_shkola_chto-delat-posle-vyplaty-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "ленинградский область",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "kvsspb.ru_klientam_shkola_chto-delat-posle-vyplaty-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "важно",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "life.akbars.ru_personal-finance_zhivem-po-zakonu_kak-pravilno-zak.txt"
+      ]
+    },
+    {
+      "name": "национальный бюро кредитный история (нбки)",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "life.akbars.ru_personal-finance_zhivem-po-zakonu_kak-pravilno-zak.txt"
+      ]
+    },
+    {
+      "name": "бти",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "life.akbars.ru_personal-finance_zhivem-po-zakonu_kak-pravilno-zak.txt"
+      ]
+    },
+    {
+      "name": "ак барс банк",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "life.akbars.ru_personal-finance_zhivem-po-zakonu_kak-pravilno-zak.txt"
+      ]
+    },
+    {
+      "name": "подробный",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "life.akbars.ru_personal-finance_zhivem-po-zakonu_kak-pravilno-zak.txt"
+      ]
+    },
+    {
+      "name": "бюро кредитный история",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "life.akbars.ru_personal-finance_zhivem-po-zakonu_kak-pravilno-zak.txt"
+      ]
+    },
+    {
+      "name": "ооо «миро квартира",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "mirkvartir.ru_journal_assistant_2021_04_12_kak-pravilno-zakryt.txt"
+      ]
+    },
+    {
+      "name": "ооо \"молодострой\"",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "molodostroy.ru_catalog_detail_voennaya-ipoteka-sberbank.txt"
+      ]
+    },
+    {
+      "name": "чек-лист",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "navigator-tmn.ru_blog_chek-list-dejstvij-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "недвижимость",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "navigator-tmn.ru_blog_chek-list-dejstvij-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "гк «навигатор девелопмент",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "navigator-tmn.ru_blog_chek-list-dejstvij-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "гк «навигатор. девелопмент",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "navigator-tmn.ru_blog_chek-list-dejstvij-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "затюменский",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "navigator-tmn.ru_blog_chek-list-dejstvij-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "цимлянский озеро",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "navigator-tmn.ru_blog_chek-list-dejstvij-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "тюмень",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "navigator-tmn.ru_blog_chek-list-dejstvij-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "перевернуть",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    {
+      "name": "пв",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    {
+      "name": "вооружённый сила",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    {
+      "name": "инс",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    {
+      "name": "жк «южный пушкино",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    {
+      "name": "пушкинский район",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    {
+      "name": "ростокино",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    {
+      "name": "корпус 1",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    {
+      "name": "ильинский с/п ильинский",
+      "type": "LOC",
+      "mentions": 1,
+      "files": [
+        "novostroy-m.ru_banki_sberbank_programs_voennaya.txt"
+      ]
+    },
+    {
+      "name": "команда райффайзный банк",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "raiffeisen.ru_wiki_chto-nuzhno-sdelat-dlya-pogasheniya-ipoteki-i.txt"
+      ]
+    },
+    {
+      "name": "единый госреестр недвижимость",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "семья",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "ситниковый екатерина владимирович",
+      "type": "PER",
+      "mentions": 1,
+      "files": [
+        "samoletplus.ru_journal_chto-delat-posle-pogasheniya-ipoteki.txt"
+      ]
+    },
+    {
+      "name": "национальный уц минцифра",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "sberbank.ru_ru_person_credits_home_mil.txt"
+      ]
+    },
+    {
+      "name": "банк синара банк синара",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "sinara.ru_chastnym-licam_blog_kredity_chto-nuzhno-sdelat-pos.txt"
+      ]
+    },
+    {
+      "name": "мфц (мои документ",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt"
+      ]
+    },
+    {
+      "name": "единый государственный реестр недвижимость (егрн)",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt"
+      ]
+    },
+    {
+      "name": "свобода",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "skejs.ru_press_news_ipoteka-zakryta-chto-dalshe-poshagovaya.txt"
+      ]
+    },
+    {
+      "name": "уралсиб",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "uralsib.ru_faq_personal_ipoteka_pogashenie-ipoteki_chto-delat.txt"
+      ]
+    },
+    {
+      "name": "сотрудник банк",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "uralsib.ru_faq_personal_ipoteka_pogashenie-ipoteki_chto-delat.txt"
+      ]
+    },
+    {
+      "name": "росреестра²",
+      "type": "ORG",
+      "mentions": 1,
+      "files": [
+        "uralsib.ru_faq_personal_ipoteka_pogashenie-ipoteki_chto-delat.txt"
+      ]
+    }
+  ]
+}

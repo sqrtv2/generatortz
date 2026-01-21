@@ -1,0 +1,139 @@
+{
+  "summary": {
+    "total_urls": 14,
+    "bs_words": 10376,
+    "tf_words": 10924,
+    "trafilatura_better": 6,
+    "bs_better": 7,
+    "equal": 1
+  },
+  "results": [
+    {
+      "url": "https://www.vbr.ru/banki/help/mortgage/chto-delat-posle-zakrytiya-ipoteki/",
+      "status": null,
+      "error": "fetch_failed"
+    },
+    {
+      "url": "https://domrfbank.ru/blog/chto-nuzhno-sdelat-posle-pogasheniya-ipoteki/",
+      "status": 200,
+      "bs_words": 467,
+      "tf_words": 504,
+      "bs_chars": 3287,
+      "tf_chars": 3518
+    },
+    {
+      "url": "https://www.sravni.ru/ipoteka/info/chto-delat-posle-pogashenija-ipoteki/",
+      "status": 200,
+      "bs_words": 12,
+      "tf_words": 52,
+      "bs_chars": 109,
+      "tf_chars": 387
+    },
+    {
+      "url": "https://samoletplus.ru/journal/chto-delat-posle-pogasheniya-ipoteki/",
+      "status": 200,
+      "bs_words": 1179,
+      "tf_words": 1042,
+      "bs_chars": 8384,
+      "tf_chars": 7348
+    },
+    {
+      "url": "https://www.raiffeisen.ru/wiki/chto-nuzhno-sdelat-dlya-pogasheniya-ipoteki-ili-kredita/",
+      "status": 200,
+      "bs_words": 696,
+      "tf_words": 468,
+      "bs_chars": 5107,
+      "tf_chars": 3486
+    },
+    {
+      "url": "https://blog.domclick.ru/ipoteka/post/ipoteka-vyplachena-obremenenie-snyato-chto-delat-dalshe",
+      "status": null,
+      "error": "fetch_failed"
+    },
+    {
+      "url": "https://skejs.ru/press/news/ipoteka-zakryta-chto-dalshe-poshagovaya-instrukciya-posle-pogasheniya-kredita",
+      "status": 200,
+      "bs_words": 2226,
+      "tf_words": 2269,
+      "bs_chars": 16365,
+      "tf_chars": 16454
+    },
+    {
+      "url": "https://www.atb.su/blog/ipoteka/chto-delat-posle-pogasheniya-ipoteki/",
+      "status": 200,
+      "bs_words": 679,
+      "tf_words": 644,
+      "bs_chars": 5017,
+      "tf_chars": 4699
+    },
+    {
+      "url": "https://navigator-tmn.ru/blog/chek-list-dejstvij-posle-pogasheniya-ipoteki/",
+      "status": 200,
+      "bs_words": 1165,
+      "tf_words": 1160,
+      "bs_chars": 8529,
+      "tf_chars": 8478
+    },
+    {
+      "url": "https://uralsib.ru/faq/personal/ipoteka/pogashenie-ipoteki/chto-delat-posle-polnogo-pogasheniya-ipoteki",
+      "status": 200,
+      "bs_words": 325,
+      "tf_words": 272,
+      "bs_chars": 2325,
+      "tf_chars": 1970
+    },
+    {
+      "url": "https://finance.rambler.ru/realty/55567292-kak-pravilno-zakryt-ipoteku-i-snyat-obremenenie-posle-pogasheniya/",
+      "status": 200,
+      "bs_words": 1139,
+      "tf_words": 1153,
+      "bs_chars": 8618,
+      "tf_chars": 8743
+    },
+    {
+      "url": "https://sinara.ru/chastnym-licam/blog/kredity/chto-nuzhno-sdelat-posle-pogasheniya-ipoteki-ili-kredita",
+      "status": 200,
+      "bs_words": 894,
+      "tf_words": 747,
+      "bs_chars": 6413,
+      "tf_chars": 5397
+    },
+    {
+      "url": "https://www.mirkvartir.ru/journal/assistant/2021/04/12/kak-pravilno-zakryt/",
+      "status": 200,
+      "bs_words": 1594,
+      "tf_words": 1034,
+      "bs_chars": 11576,
+      "tf_chars": 7475
+    },
+    {
+      "url": "https://georgievsk.ru/about/info/messages/207/13771/",
+      "status": null,
+      "error": "fetch_failed"
+    },
+    {
+      "url": "https://life.akbars.ru/personal-finance/zhivem-po-zakonu/kak-pravilno-zakryt-ipoteku-poshagovoe-rukovodstvo/",
+      "status": 200,
+      "bs_words": 0,
+      "tf_words": 930,
+      "bs_chars": 0,
+      "tf_chars": 6530
+    },
+    {
+      "url": "https://www.cian.ru/stati-kak-snjat-obremenenie-s-kvartiry-posle-vyplaty-ipoteki-328348/",
+      "status": 200,
+      "bs_words": 0,
+      "tf_words": 0,
+      "bs_chars": 0,
+      "tf_chars": 0
+    },
+    {
+      "url": "https://kvsspb.ru/klientam/shkola/chto-delat-posle-vyplaty-ipoteki/",
+      "status": 200,
+      "bs_words": 0,
+      "tf_words": 649,
+      "bs_chars": 0,
+      "tf_chars": 4773
+    }
+  ]
+}
